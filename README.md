@@ -15,6 +15,10 @@
 - [iloveslop](https://github.com/srmdn/iloveslop) — a rulebook that makes your agent ship the internet's favorite look. On purpose.
 - [chromext](https://github.com/srmdn/chromext) — small Chrome extensions with minimal permissions. No tracking.
 
+**Starred projects**
+
+- [Browse by category](https://github.com/srmdn?tab=stars) — 200+ repos in 12 lists, from coding agents to Quran tooling.
+
 ---
 
 [Blog](https://srmdn.com) · [Ko-fi](https://ko-fi.com/srmdn) · [Trakteer](https://trakteer.id/srmdn/tip)
